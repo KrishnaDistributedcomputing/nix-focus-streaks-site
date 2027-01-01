@@ -1,0 +1,28 @@
+# Nix: Focus Streaks
+
+> Nix: Focus Streaks is a free, local-only focus timer with optional app blocking for iPhone and iPad. No account, no subscriptions, no leagues.
+
+Tagline: Put the phone down, stack a streak.
+
+Nix is a free iPhone and iPad app. Pick Focus, Meditate, Pomodoro, or Strict Mode, put the device down, and earn XP, streaks, and badges. Optional app blocking uses Apple's Screen Time tools. The timer still works if you skip blocking.
+
+## Facts
+
+- Price: Free. No in-app purchases. No subscriptions.
+- Account: None. Local-only. No sign-up.
+- Platform: iPhone and iPad.
+- Modes: Focus, Meditate, Pomodoro, Strict Mode.
+- Also includes: Quick Start (Study, Work, Reading, Creative), Routines, 16 Playbooks, XP, streaks, badges, Weekly Recap, widgets, Live Activities, Siri, and Shortcuts.
+- Privacy: Sessions, XP, and streaks stay on the device and are not uploaded.
+- App blocking: Optional. Uses Apple's Screen Time tools. Nix does not see which apps you choose to block.
+- Leagues: None.
+- Version in review: 1.1
+- Credit: Made with care by Krishna
+
+## Official URLs
+
+- Marketing site: https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/
+- Support: https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/support/
+- Privacy Policy: https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/privacy/
+- App Store: https://apps.apple.com/app/id6836894462
+- App Store ID: 6836894462

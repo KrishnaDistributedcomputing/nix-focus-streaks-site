@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/sitemap.xml

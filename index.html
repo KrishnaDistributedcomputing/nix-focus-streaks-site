@@ -4,64 +4,352 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="description" content="Answers to common questions about the Nix: Focus Streaks iOS and iPadOS app.">
-    <meta property="og:title" content="Nix: Focus Streaks Support">
-    <meta property="og:description" content="Answers to common questions about the Nix: Focus Streaks iOS and iPadOS app.">
+    <meta name="theme-color" content="#062f65">
+    <meta name="description" content="Nix: Focus Streaks is a free, local-only focus timer with optional app blocking for iPhone and iPad. No account, no subscriptions, no leagues.">
+    <meta name="apple-itunes-app" content="app-id=6836894462">
+    <link rel="canonical" href="https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/">
+    <meta property="og:title" content="Nix: Focus Streaks">
+    <meta property="og:description" content="Nix: Focus Streaks is a free, local-only focus timer with optional app blocking for iPhone and iPad. No account, no subscriptions, no leagues.">
     <meta property="og:type" content="website">
-    <title>Nix: Focus Streaks Support</title>
-    <link rel="icon" href="data:,">
+    <meta property="og:url" content="https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/">
+    <meta property="og:image" content="https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Nix: Focus Streaks app icon, a smiling teal shield with a gold star">
+    <meta property="og:site_name" content="Nix: Focus Streaks">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nix: Focus Streaks">
+    <meta name="twitter:description" content="Nix: Focus Streaks is a free, local-only focus timer with optional app blocking for iPhone and iPad. No account, no subscriptions, no leagues.">
+    <meta name="twitter:image" content="https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/assets/og-image.png">
+    <meta name="twitter:image:alt" content="Nix: Focus Streaks app icon, a smiling teal shield with a gold star">
+    <title>Nix: Focus Streaks — Free Focus Timer for iPhone and iPad</title>
+    <link rel="icon" href="assets/favicon.ico" sizes="any">
+    <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="stylesheet" href="site.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "MobileApplication",
+          "@id": "https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/#app",
+          "name": "Nix: Focus Streaks",
+          "alternateName": "Nix",
+          "description": "Nix: Focus Streaks is a free, local-only focus timer with optional app blocking for iPhone and iPad. No account, no subscriptions, no leagues.",
+          "url": "https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/",
+          "downloadUrl": "https://apps.apple.com/app/id6836894462",
+          "installUrl": "https://apps.apple.com/app/id6836894462",
+          "image": "https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/assets/icon-512.png",
+          "operatingSystem": "iOS, iPadOS",
+          "applicationCategory": "ProductivityApplication",
+          "softwareVersion": "1.1",
+          "isAccessibleForFree": true,
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Krishna"
+          },
+          "publisher": {
+            "@type": "Person",
+            "name": "Krishna"
+          },
+          "featureList": [
+            "Focus, Meditate, Pomodoro, and Strict Mode timers",
+            "Optional app blocking with Apple's Screen Time tools",
+            "Routines, daily limits, and 16 Playbooks",
+            "XP, streaks, badges, and Weekly Recap",
+            "Live Activities, widgets, Siri, and Shortcuts"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/#website",
+          "name": "Nix: Focus Streaks",
+          "url": "https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/",
+          "description": "Nix: Focus Streaks is a free, local-only focus timer with optional app blocking for iPhone and iPad. No account, no subscriptions, no leagues.",
+          "publisher": {
+            "@type": "Person",
+            "name": "Krishna"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What Is Nix: Focus Streaks?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nix: Focus Streaks is a free, local-only focus timer with optional app blocking for iPhone and iPad. No account, no subscriptions, no leagues."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Nix Require an Account?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Nix is local-only. You never create an account or sign up. Your sessions, XP, badges, and streaks stay on your device."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Nix Free?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Nix is free, with no in-app purchases and no subscriptions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How Does Optional App Blocking Work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "App blocking is optional. If you turn it on, Nix uses Apple's Screen Time tools to block the apps you choose during a session, schedule, or daily limit. Apple keeps those choices private, and Nix does not see which apps you block."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I Use Nix as a Timer Only?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You can skip app blocking and still use Focus, Meditate, Pomodoro, or Strict Mode as a timer. XP and streaks still work."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How Do XP and Daily Streaks Work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You earn 15 XP for every full 15-minute block, plus a +5 XP no-peek bonus when you let the timer finish. Focusing for 15 minutes in a day builds your daily streak. If you miss a day, a streak freeze can cover you if you have one."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What Modes Does Nix Include?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nix includes Focus, Meditate, Pomodoro, and Strict Mode. You can also start quickly with Study, Work, Reading, or Creative."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Nix Work on iPhone and iPad?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Nix is made for iPhone and iPad, works in light and dark mode, plays offline background sounds, and supports widgets, Live Activities, Siri, and Shortcuts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where Does My Progress Stay?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Your sessions, XP, and streaks stay on your device. Nix does not upload them, and there is no account to sync across devices."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
   </head>
-  <body>
+  <body class="landing">
+    <a class="skip-link" href="#main">Skip to Content</a>
     <div class="site-frame">
       <header class="site-header">
-        <a class="site-name" href="./">Nix: Focus Streaks</a>
+        <a class="site-name" href="./">
+          <img src="assets/icon-192.webp" width="36" height="36" alt="">
+          Nix: Focus Streaks
+        </a>
         <nav class="site-nav" aria-label="Site">
+          <a href="#faq">FAQ</a>
+          <a href="support/">Support</a>
           <a href="privacy/">Privacy Policy</a>
-          <a href="support/" aria-current="page">Support</a>
         </nav>
       </header>
-      <main>
-        <h1>Nix: Focus Streaks Support</h1>
-        <p class="page-intro">Answers to common questions about the iOS and iPadOS app. For anything else, email <a href="mailto:krishnaazure1975-9ykjc2@mail.grokbot.com">krishnaazure1975-9ykjc2@mail.grokbot.com</a>.</p>
 
-        <section>
-          <h2>How does a streak work?</h2>
-          <p>A day counts when your focused minutes for that day reach 15. The streak is how many counting days you have in a row. Today does not fail the streak before the day is over. Minutes from a session count on the day the session started.</p>
-          <p>A day still counts toward the streak at 15 focused minutes, even if your daily goal is higher.</p>
-          <p>You start with 2 streak freezes and can hold 3. A missed day spends one freeze and the streak stays. With none left, the streak resets. Each time the streak lands on a multiple of 7, you earn one freeze back if you are under the cap. Today does not spend a freeze before the day is over.</p>
+      <main id="main">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow">Free for iPhone and iPad</p>
+            <h1 id="hero-title">Nix: Focus Streaks</h1>
+            <p class="tagline">Put the phone down, stack a streak.</p>
+            <p class="hero-lead">Nix: Focus Streaks is a free, local-only focus timer with optional app blocking for iPhone and iPad. No account, no subscriptions, no leagues.</p>
+            <!--
+              APP_STORE_CTA_LABEL
+              While the app is not yet live, keep the button text as:
+                Coming Soon to the App Store
+              When Nix is available, change every App Store button label to:
+                Download on the App Store
+              Keep the href as https://apps.apple.com/app/id6836894462
+            -->
+            <p class="hero-actions">
+              <a class="button" href="https://apps.apple.com/app/id6836894462">Coming Soon to the App Store</a>
+            </p>
+            <p class="hero-note">Version 1.1 is coming soon. The timer works on its own, and app blocking stays optional.</p>
+          </div>
+          <figure class="hero-art">
+            <picture>
+              <source srcset="assets/icon-512.webp" type="image/webp">
+              <img src="assets/icon-512.png" width="512" height="512" alt="Nix: Focus Streaks app icon, a smiling teal shield with a gold star">
+            </picture>
+          </figure>
         </section>
 
-        <section>
-          <h2>Allowing Screen Time</h2>
-          <p>If you allow Screen Time, Apple asks you to confirm. You can then pick the apps or categories to shield during a focus session.</p>
-          <p>You can skip this and still use Nix as a timer. The timer, XP, and streak still work. Shields stay off until you allow Screen Time and pick apps.</p>
+        <section aria-labelledby="how-title">
+          <h2 id="how-title">How It Works</h2>
+          <ol class="steps">
+            <li>
+              <h3>Pick a Mode</h3>
+              <p>Choose Focus, Meditate, Pomodoro, or Strict Mode. Or tap Study, Work, Reading, or Creative to start in one tap.</p>
+            </li>
+            <li>
+              <h3>Put Your Device Down</h3>
+              <p>Start the timer and give the session your attention. If you want, optional app blocking can keep distracting apps out of reach.</p>
+            </li>
+            <li>
+              <h3>Stack a Streak</h3>
+              <p>Earn XP, keep a daily streak, collect badges, and look back with a Weekly Recap. It is just you versus you.</p>
+            </li>
+          </ol>
         </section>
 
-        <section>
-          <h2>How do I add the widget?</h2>
-          <p>On the Home Screen, touch and hold the wallpaper, tap the plus button, and search for Nix: Focus Streaks.</p>
-          <p>The widget shows your current streak and how many minutes you have focused today. It updates when a session finishes. The widget reads the same on-device snapshot as the app.</p>
+        <section aria-labelledby="modes-title">
+          <h2 id="modes-title">Four Ways to Focus</h2>
+          <p>Pick the mode that fits the moment. Each one is a timer first, with optional blocking if you want it.</p>
+          <ul class="mode-grid">
+            <li>
+              <h3>Focus</h3>
+              <p>Give the task in front of you some dedicated time.</p>
+            </li>
+            <li>
+              <h3>Meditate</h3>
+              <p>Take a quiet break with your device put aside.</p>
+            </li>
+            <li>
+              <h3>Pomodoro</h3>
+              <p>Mix focus sprints with short breaks.</p>
+            </li>
+            <li>
+              <h3>Strict Mode</h3>
+              <p>Lock in your session so it can't be ended early.</p>
+            </li>
+          </ul>
         </section>
 
-        <section>
-          <h2>How do I reset progress?</h2>
-          <p>Open About &amp; Help in the app and choose Reset progress on this phone. Sessions, XP, and the streak are deleted on this device. Screen Time access and the apps you picked stay as they are.</p>
-          <p>You can also delete the app to remove its data from this device.</p>
+        <section aria-labelledby="more-title">
+          <h2 id="more-title">Routines, Playbooks, and Recaps</h2>
+          <ul class="feature-list">
+            <li>
+              <h3>Routines and Playbooks</h3>
+              <p>Set up recurring schedules and daily app limits. Start from 16 Playbooks for work, study, family, and unplugging, then adjust them to fit your day.</p>
+            </li>
+            <li>
+              <h3>XP, Streaks, and Badges</h3>
+              <p>Earn 15 XP for every full 15-minute block. Focus for 15 minutes in a day to build your daily streak, level up, and collect badges.</p>
+            </li>
+            <li>
+              <h3>Weekly Recap</h3>
+              <p>Focus Insights shows your daily focus, a 12-week calendar, your best day, and your peak hour. Share a Weekly Recap when you want a snapshot of the week.</p>
+            </li>
+            <li>
+              <h3>Stay Close Without Opening the App</h3>
+              <p>Follow a session with a Live Activity, add Home Screen and Lock Screen widgets, and use Siri and Shortcuts to start a focus session.</p>
+            </li>
+          </ul>
         </section>
 
-        <section>
-          <h2>Privacy</h2>
-          <p>Nix stores your sessions, streak, and settings on your device. There is no account, no server, and no analytics. Nix never sees which apps you open. Apple keeps that private.</p>
-          <p><a href="privacy/">Privacy Policy</a></p>
+        <section aria-labelledby="blocking-title">
+          <h2 id="blocking-title">Optional App Blocking</h2>
+          <p>Optional blocking uses Apple's Screen Time tools. You pick the apps to block during a session, and Apple keeps that choice private. Nix does not see which apps you choose.</p>
+          <p>Prefer to skip that setup? Use Nix as a timer only and still earn XP and streaks.</p>
         </section>
 
-        <section>
-          <h2>Contact</h2>
-          <p>Email: <a href="mailto:krishnaazure1975-9ykjc2@mail.grokbot.com">krishnaazure1975-9ykjc2@mail.grokbot.com</a></p>
+        <section aria-labelledby="privacy-title">
+          <h2 id="privacy-title">Free and Private by Design</h2>
+          <ul class="plain-list">
+            <li>Free, with no in-app purchases and no subscriptions.</li>
+            <li>Local-only: no account and no sign-up.</li>
+            <li>Sessions, XP, and streaks stay on your device and are not uploaded.</li>
+            <li>Progress is personal. There are no leagues.</li>
+            <li>Reset your progress anytime from the Profile tab.</li>
+          </ul>
+          <p><a href="privacy/">Read the Privacy Policy</a></p>
+        </section>
+
+        <section class="faq" id="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Frequently Asked Questions</h2>
+
+          <details>
+            <summary>What Is Nix: Focus Streaks?</summary>
+            <p>Nix: Focus Streaks is a free, local-only focus timer with optional app blocking for iPhone and iPad. No account, no subscriptions, no leagues.</p>
+          </details>
+
+          <details>
+            <summary>Does Nix Require an Account?</summary>
+            <p>No. Nix is local-only. You never create an account or sign up. Your sessions, XP, badges, and streaks stay on your device.</p>
+          </details>
+
+          <details>
+            <summary>Is Nix Free?</summary>
+            <p>Yes. Nix is free, with no in-app purchases and no subscriptions.</p>
+          </details>
+
+          <details>
+            <summary>How Does Optional App Blocking Work?</summary>
+            <p>App blocking is optional. If you turn it on, Nix uses Apple's Screen Time tools to block the apps you choose during a session, schedule, or daily limit. Apple keeps those choices private, and Nix does not see which apps you block.</p>
+          </details>
+
+          <details>
+            <summary>Can I Use Nix as a Timer Only?</summary>
+            <p>Yes. You can skip app blocking and still use Focus, Meditate, Pomodoro, or Strict Mode as a timer. XP and streaks still work.</p>
+          </details>
+
+          <details>
+            <summary>How Do XP and Daily Streaks Work?</summary>
+            <p>You earn 15 XP for every full 15-minute block, plus a +5 XP no-peek bonus when you let the timer finish. Focusing for 15 minutes in a day builds your daily streak. If you miss a day, a streak freeze can cover you if you have one.</p>
+          </details>
+
+          <details>
+            <summary>What Modes Does Nix Include?</summary>
+            <p>Nix includes Focus, Meditate, Pomodoro, and Strict Mode. You can also start quickly with Study, Work, Reading, or Creative.</p>
+          </details>
+
+          <details>
+            <summary>Does Nix Work on iPhone and iPad?</summary>
+            <p>Yes. Nix is made for iPhone and iPad, works in light and dark mode, plays offline background sounds, and supports widgets, Live Activities, Siri, and Shortcuts.</p>
+          </details>
+
+          <details>
+            <summary>Where Does My Progress Stay?</summary>
+            <p>Your sessions, XP, and streaks stay on your device. Nix does not upload them, and there is no account to sync across devices.</p>
+          </details>
+        </section>
+
+        <section aria-labelledby="help-title">
+          <h2 id="help-title">Support and Privacy</h2>
+          <p>Need help with streaks, widgets, or resetting progress? Visit Support. To see what stays on your device, read the Privacy Policy.</p>
+          <p class="hero-actions">
+            <a class="button button-secondary" href="support/">Visit Support</a>
+            <a class="button button-secondary" href="privacy/">Read the Privacy Policy</a>
+          </p>
         </section>
       </main>
-      <footer class="site-footer">Made with care by Krishna.</footer>
+
+      <footer class="site-footer">
+        <p class="footer-links">
+          <a href="https://apps.apple.com/app/id6836894462">Coming Soon to the App Store</a>
+          <a href="support/">Support</a>
+          <a href="privacy/">Privacy Policy</a>
+        </p>
+        <p>Made with care by Krishna</p>
+      </footer>
     </div>
   </body>
 </html>
