@@ -21,8 +21,8 @@ Nix is a free iPhone and iPad app. Pick Focus, Meditate, Pomodoro, or Strict Mod
 
 ## Official URLs
 
-- Marketing site: https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/
-- Support: https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/support/
-- Privacy Policy: https://krishnadistributedcomputing.github.io/nix-focus-streaks-site/privacy/
+- Marketing site: https://nix.appsbykrishna.com/
+- Support: https://nix.appsbykrishna.com/support/
+- Privacy Policy: https://nix.appsbykrishna.com/privacy/
 - App Store: https://apps.apple.com/app/id6836894462
 - App Store ID: 6836894462
